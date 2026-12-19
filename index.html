@@ -30,10 +30,10 @@
   --forest: #2C5138;
   --forest-deep: #1F3B28;
   --ink: #1E2721;
-  --muted: #5A665D;
+  --muted: #4D5951;
   --sage: #96C39C;
   --cream: #FAF6EB;
-  --line: #D8D2C5;
+  --line: #D0C9BB;
   --wrap: 1240px;
   --gutter: clamp(1.25rem, 5vw, 3rem);
   --section: clamp(4.5rem, 9vw, 8rem);
@@ -244,6 +244,25 @@ p { text-wrap: pretty; }
 .site-footer .foot-brand svg { width: 18px; height: 18px; color: var(--forest); }
 .site-footer .foot-link { margin-left: auto; }
 @media (max-width: 479px) { .site-footer .foot-link { margin-left: 0; } }
+
+/* Mörka band för kontrast: Arbetssätt, Kontakt och sidfot */
+.section--dark, .site-footer { background: var(--forest); color: var(--cream); }
+.section--dark::before, .section--dark + .section::before { display: none; }
+.section--dark h2, .section--dark h3 { color: var(--cream); }
+.section--dark .spec-head p, .section--dark .step p, .section--dark .contact > p, .section--dark .contact-meta { color: rgba(250, 246, 235, .76); }
+.section--dark .step .n { color: var(--sage); }
+.section--dark .step::before { border-color: var(--sage); background: var(--forest); }
+.section--dark .step.is-reached::before { background: var(--sage); }
+.section--dark :focus-visible, .site-footer :focus-visible { outline-color: var(--cream); }
+.section--dark ::selection { background: var(--sage); color: var(--ink); }
+.section--dark .email { color: var(--cream); }
+.section--dark .email:hover { background-image: linear-gradient(var(--cream), var(--cream)); }
+.section--dark .contact-meta a { color: var(--cream); text-decoration-color: var(--sage); }
+.site-footer { border-top: 1px solid rgba(250, 246, 235, .14); }
+.site-footer .wrap { color: rgba(250, 246, 235, .7); }
+.site-footer .foot-brand { color: var(--cream); }
+.site-footer .foot-brand svg { color: var(--sage); }
+.site-footer a { color: var(--cream); text-decoration-color: var(--sage); }
 </style>
 </head>
 <body>
@@ -359,7 +378,7 @@ p { text-wrap: pretty; }
     </div>
   </section>
 
-  <section class="section" id="arbetssatt" aria-labelledby="arbetssatt-rubrik">
+  <section class="section section--dark" id="arbetssatt" aria-labelledby="arbetssatt-rubrik">
     <div class="wrap spec">
       <header class="spec-head" data-reveal>
         <h2 id="arbetssatt-rubrik">Arbetssätt</h2>
@@ -410,7 +429,7 @@ p { text-wrap: pretty; }
     </div>
   </section>
 
-  <section class="section" id="kontakt" aria-labelledby="kontakt-rubrik">
+  <section class="section section--dark" id="kontakt" aria-labelledby="kontakt-rubrik">
     <div class="wrap spec">
       <header class="spec-head" data-reveal>
         <h2 id="kontakt-rubrik">Berätta om ert projekt</h2>
