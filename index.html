@@ -176,16 +176,8 @@ p { text-wrap: pretty; }
 @media (max-width: 639px) { .step { grid-template-columns: minmax(0, 1fr); } }
 
 /* Om Gaidens */
-.profile { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 2rem clamp(2rem, 4vw, 3.5rem); align-items: start; }
-.monogram { width: 100%; }
-@media (max-width: 639px) {
-  .profile { grid-template-columns: minmax(0, 1fr); }
-  .monogram { width: 120px; }
-}
-.profile h3 { font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); line-height: 1.2; letter-spacing: -.02em; color: var(--forest); }
-.role { margin-top: .35rem; color: var(--muted); font-size: 1rem; }
-.bio { margin-top: 1.5rem; max-width: 62ch; }
-.bio p + p { margin-top: 1rem; }
+.about .bio { max-width: 62ch; }
+.about .bio p + p { margin-top: 1rem; }
 .facts { margin-top: 2rem; max-width: 62ch; border-top: 1px solid var(--line); }
 .facts div { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1rem; padding-block: .85rem; border-bottom: 1px solid var(--line); }
 .facts dt { color: var(--muted); font-size: .9375rem; }
@@ -333,24 +325,17 @@ p { text-wrap: pretty; }
         <h2 id="om-rubrik">Om Gaidens</h2>
         <p>Gaidens AB grundades 2025 och drivs från Göteborgsregionen.</p>
       </header>
-      <div class="profile">
-        <svg class="monogram" viewBox="-110 -110 220 220" aria-hidden="true" focusable="false">
-          <circle r="100" fill="none" stroke="#2C5138" stroke-width="3"/>
-          <text x="0" y="20" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="56" font-weight="500" letter-spacing="-1" fill="#2C5138">EP</text>
-        </svg>
-        <div>
-          <h3>Eric Pehrsson</h3>
-          <p class="role">Grundare, projektledare och utvecklare</p>
-          <div class="bio">
-            <p>Eric är mjukvaruutvecklare i grunden och leder i dag tekniska utvecklingsprojekt. Under mer än fem år inom R&amp;D i energisektorn har han arbetat som Scrum Master, Product Owner, gruppchef och projektledare, i projekt med FPGA-baserade och hårdvarunära system som drivs i formella grindmodeller.</p>
-            <p>Han trivs där teknik och struktur möts: att bryta ner det komplexa, få team att dra åt samma håll och hålla en plan som stämmer med verkligheten. Vid sidan av uppdragen bygger han egna produkter med AI-agenter.</p>
-          </div>
-          <dl class="facts">
-            <div><dt>Roller</dt><dd>Projektledare, Scrum Master, Product Owner, gruppchef</dd></div>
-            <div><dt>Teknik</dt><dd>FPGA och hårdvarunära system, mjukvaruutveckling, AI-agenter</dd></div>
-            <div><dt>Metoder</dt><dd>Grindmodeller, Scrum, arbetsnedbrytning och planering</dd></div>
-          </dl>
+      <div class="about">
+        <div class="bio">
+          <p>Bakom Gaidens står en mjukvaruutvecklare som i dag leder tekniska utvecklingsprojekt. Erfarenheten kommer från mer än fem år inom R&amp;D i energisektorn, som Scrum Master, Product Owner, gruppchef och projektledare, i projekt med FPGA-baserade och hårdvarunära system som drivs i formella grindmodeller.</p>
+          <p>Vi trivs där teknik och struktur möts: att bryta ner det komplexa, få team att dra åt samma håll och hålla en plan som stämmer med verkligheten. Vid sidan av uppdragen bygger vi egna produkter med AI-agenter.</p>
         </div>
+        <dl class="facts">
+          <div><dt>Roller</dt><dd>Projektledare, Scrum Master, Product Owner, gruppchef</dd></div>
+          <div><dt>Teknik</dt><dd>FPGA och hårdvarunära system, mjukvaruutveckling, AI-agenter</dd></div>
+          <div><dt>Metoder</dt><dd>Grindmodeller, Scrum, arbetsnedbrytning och planering</dd></div>
+        </dl>
+      </div>
       </div>
     </div>
   </section>
