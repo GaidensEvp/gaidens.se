@@ -155,6 +155,10 @@ p { text-wrap: pretty; }
 .service { border-top: 1px solid var(--line); padding-block: 1.5rem 2.5rem; }
 .service h3 { font-size: 1.3125rem; line-height: 1.3; letter-spacing: -.01em; }
 .service p { margin-top: .75rem; color: var(--muted); }
+.service--wide { grid-column: 1 / -1; padding-bottom: 0; }
+.service--wide p { max-width: 62ch; }
+.service a { color: var(--forest); text-decoration-color: var(--sage); text-decoration-thickness: 2px; text-underline-offset: .25em; white-space: nowrap; }
+.service a:hover { text-decoration-color: var(--forest); }
 
 /* Uppdrag i urval */
 .cases { list-style: none; padding: 0; }
@@ -346,6 +350,10 @@ p { text-wrap: pretty; }
         <article class="service" data-reveal style="--i:3">
           <h3>AI och automation</h3>
           <p>Praktisk AI i vardagen: agentflöden, automatiserade arbetsflöden och språkmodeller kopplade till era system och er data.</p>
+        </article>
+        <article class="service service--wide" data-reveal style="--i:4">
+          <h3>Anbud och ramavtal</h3>
+          <p>Vi hjälper mindre företag att sälja till kommuner, regioner och myndigheter. Vi läser kraven och skriver anbudet, och ni sätter priset. <a href="/anbud/">Läs mer om anbud</a></p>
         </article>
       </div>
     </div>
